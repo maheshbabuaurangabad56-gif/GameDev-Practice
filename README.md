@@ -15,3 +15,6 @@ My Git and GitHub learning repository.
 
 ## upcoming features
 -player dash mechanic
+
+## Teammate contribution
+-Teammate: Initial collaboration setup.
